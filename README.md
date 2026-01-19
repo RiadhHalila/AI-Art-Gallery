@@ -5,7 +5,7 @@ This project is a specialized web gallery designed to showcase the power of **Pr
 ## 🖼️ Preview
 
 ![Gallery Preview](gallery-preview.png)
-_Interface showcasing the synergy between Gemini-generated art and technical prompts._
+
 
 ## 🌟 Key Features
 
