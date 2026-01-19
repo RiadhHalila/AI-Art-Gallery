@@ -1,0 +1,5 @@
+/* Ce fichier est utilisé pour cacher l'input de fichier par défaut,
+   car nous utilisons un <label> stylisé comme un bouton à la place. */
+.hidden {
+  display: none;
+}
